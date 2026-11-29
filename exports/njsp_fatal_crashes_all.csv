@@ -1,4 +1,5 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14941,2026-11-29,00:00:00,12,Middlesex,1204,East Brunswick Twsp,18,State Highway 18,1,1,0,0,0,2026-11-29 21:59:34
 2026,14940,2026-11-25,12:09:00,02,Bergen,0217,Fair Lawn Boro,507,County 507,1,0,0,1,0,2026-11-26 23:27:30
 2026,14939,2026-11-24,12:49:00,09,Hudson,0906,Jersey City,,Garfield Avenue,1,1,0,0,0,2026-11-26 23:27:30
 2026,14936,2026-11-23,00:59:00,12,Middlesex,1202,Cranbury Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-11-24 01:58:43

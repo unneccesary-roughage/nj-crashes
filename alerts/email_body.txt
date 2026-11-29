@@ -1,7 +1,7 @@
-RUNDATE: Fri Nov 27 10:00:03 EST 2026
+RUNDATE: Sun Nov 29 10:00:05 EST 2026
 
-New crashes: 0
-Updated crashes: 1
+New crashes: 1
+Updated crashes: 0
 
-UPDATED:
-  - ACCID 14401 | 02/03/2026 11:22 PM | Gloucester City, Camden | 76 | Interstate 76 MP 1.2 | Killed: Driver (1), Passenger (1)
+NEW:
+  - ACCID 14941 | 11/29/2026 12:00 AM | East Brunswick Twsp, Middlesex | 18 | State Highway 18 | Killed: Driver (1)
