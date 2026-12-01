@@ -1,7 +1,15 @@
-RUNDATE: Sun Nov 29 10:00:05 EST 2026
+RUNDATE: Mon Nov 30 10:00:02 EST 2026
 
-New crashes: 1
-Updated crashes: 0
+New crashes: 5
+Updated crashes: 2
 
 NEW:
-  - ACCID 14941 | 11/29/2026 12:00 AM | East Brunswick Twsp, Middlesex | 18 | State Highway 18 | Killed: Driver (1)
+  - ACCID 14946 | 11/29/2026 8:40 PM | Newark City, Essex | 27 | State Highway 27 | Killed: Pedestrian (1)
+  - ACCID 14945 | 11/29/2026 12:09 PM | Pemberton Twsp, Burlington | None | Choctaw Dr | Killed: Driver (1)
+  - ACCID 14944 | 11/29/2026 5:27 AM | Newark City, Essex | None | McClellan St | Killed: Pedestrian (1)
+  - ACCID 14943 | 11/27/2026 10:25 PM | Newark City, Essex | 21 | State Highway 21 | Killed: Pedestrian (1)
+  - ACCID 14942 | 11/27/2026 5:03 PM | Ringwood Boro, Passaic | None | Cupsaw Dr | Killed: Driver (1)
+
+UPDATED:
+  - ACCID 14644 | 06/18/2026 9:32 AM | Franklin Boro, Sussex | 23 | State Highway 23 MP 33.4 | Killed: Driver (1)
+  - ACCID 14602 | 05/31/2026 4:06 PM | Bridgewater Twsp, Somerset | 22 | State Highway 22 MP 34.75 | Killed: Driver (1)

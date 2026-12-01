@@ -1,5 +1,10 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14946,2026-11-29,20:40:00,07,Essex,0714,Newark City,27,State Highway 27,1,0,0,1,0,2026-12-01 05:27:31
+2026,14945,2026-11-29,12:09:00,03,Burlington,0330,Pemberton Twsp,,Choctaw Dr,1,1,0,0,0,2026-12-01 05:27:31
+2026,14944,2026-11-29,05:27:00,07,Essex,0714,Newark City,,McClellan St,1,0,0,1,0,2026-12-01 05:27:31
 2026,14941,2026-11-29,00:00:00,12,Middlesex,1204,East Brunswick Twsp,18,State Highway 18,1,1,0,0,0,2026-11-29 21:59:34
+2026,14943,2026-11-27,22:25:00,07,Essex,0714,Newark City,21,State Highway 21,1,0,0,1,0,2026-12-01 05:27:31
+2026,14942,2026-11-27,17:03:00,16,Passaic,1611,Ringwood Boro,,Cupsaw Dr,1,1,0,0,0,2026-12-01 05:27:31
 2026,14940,2026-11-25,12:09:00,02,Bergen,0217,Fair Lawn Boro,507,County 507,1,0,0,1,0,2026-11-26 23:27:30
 2026,14939,2026-11-24,12:49:00,09,Hudson,0906,Jersey City,,Garfield Avenue,1,1,0,0,0,2026-11-26 23:27:30
 2026,14936,2026-11-23,00:59:00,12,Middlesex,1202,Cranbury Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-11-24 01:58:43
@@ -244,7 +249,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14646,2026-06-20,22:57:00,07,Essex,0714,Newark City,,N. 7th St,2,0,0,2,0,2026-06-22 18:42:57
 2026,14645,2026-06-20,22:16:00,01,Atlantic,0112,Hamilton Twsp,446,Atlantic City Expressway MP 11.3,1,0,0,1,0,2026-09-17 18:46:00
 2026,14658,2026-06-20,01:02:00,04,Camden,0427,Pennsauken Twsp,130,State Highway 130 MP 31.56,1,0,0,1,0,2026-07-14 16:10:22
-2026,14644,2026-06-18,09:32:00,19,Sussex,1906,Franklin Boro,23,State Highway 23 MP 33.5,1,1,0,0,0,2026-06-19 17:16:07
+2026,14644,2026-06-18,09:32:00,19,Sussex,1906,Franklin Boro,23,State Highway 23 MP 33.4,1,1,0,0,0,2026-12-01 05:27:31
 2026,14641,2026-06-16,10:45:00,03,Burlington,0334,Southampton Twsp,,Tranquility Ct,1,1,0,0,0,2026-06-18 17:57:18
 2026,14637,2026-06-16,01:29:00,11,Mercer,1101,East Windsor Twsp,95,New Jersey Turnpike,1,0,1,0,0,2026-06-17 17:47:37
 2026,14649,2026-06-15,16:15:00,17,Salem,1704,Lower Alloways Cree,626,County 626 MP .66,1,1,0,0,0,2026-10-20 18:52:14
@@ -278,7 +283,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14601,2026-05-31,22:46:00,04,Camden,0412,Cherry Hill Twsp,70,State Highway 70 MP 2.1,1,1,0,0,0,2026-07-09 17:19:24
 2026,14605,2026-05-31,17:56:00,16,Passaic,1615,West Milford Twsp,,Warwick Tpke,1,1,0,0,0,2026-11-12 21:41:48
 2026,14599,2026-05-31,16:37:00,03,Burlington,0337,Washington Twsp,542,County 542 MP 13.1,1,1,0,0,0,2026-06-01 19:53:37
-2026,14602,2026-05-31,16:06:00,18,Somerset,1806,Bridgewater Twsp,22,State Highway 22 MP 34.75,1,1,0,0,0,2026-06-02 18:36:10
+2026,14602,2026-05-31,16:06:00,18,Somerset,1806,Bridgewater Twsp,22,State Highway 22 MP 34.75,1,1,0,0,0,2026-12-01 05:27:31
 2026,14598,2026-05-31,09:30:00,02,Bergen,0256,Rutherford Boro,95,New Jersey Turnpike MP 111.6,1,1,0,0,0,2026-06-02 18:36:10
 2026,14597,2026-05-30,21:16:00,13,Monmouth,1330,Aberdeen Twsp,35,State Highway 35,1,0,0,1,0,2026-06-01 19:53:37
 2026,14596,2026-05-30,16:34:00,13,Monmouth,1337,Ocean Twsp,18,State Highway 18,1,1,0,0,0,2026-06-05 17:12:58
