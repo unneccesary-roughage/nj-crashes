@@ -1,10 +1,15 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14951,2026-11-30,17:36:00,13,Monmouth,1328,Marlboro Twsp,9,State Highway 9 (Truck (Rt. 1 and 9 Only)) MP 119.9,1,0,0,1,0,2026-12-02 12:49:57
+2026,14947,2026-11-30,03:25:00,07,Essex,0714,Newark City,78,Interstate 78,1,0,0,1,0,2026-12-02 12:49:57
 2026,14946,2026-11-29,20:40:00,07,Essex,0714,Newark City,27,State Highway 27,1,0,0,1,0,2026-12-01 05:27:31
+2026,14948,2026-11-29,18:52:00,12,Middlesex,1213,Monroe Twsp,,Avenue K,1,0,0,1,0,2026-12-02 12:49:57
 2026,14945,2026-11-29,12:09:00,03,Burlington,0330,Pemberton Twsp,,Choctaw Dr,1,1,0,0,0,2026-12-01 05:27:31
 2026,14944,2026-11-29,05:27:00,07,Essex,0714,Newark City,,McClellan St,1,0,0,1,0,2026-12-01 05:27:31
 2026,14941,2026-11-29,00:00:00,12,Middlesex,1204,East Brunswick Twsp,18,State Highway 18,1,1,0,0,0,2026-11-29 21:59:34
+2026,14949,2026-11-28,14:43:00,09,Hudson,0907,Kearny Town,7,State Highway 7,1,1,0,0,0,2026-12-02 12:49:57
 2026,14943,2026-11-27,22:25:00,07,Essex,0714,Newark City,21,State Highway 21,1,0,0,1,0,2026-12-01 05:27:31
-2026,14942,2026-11-27,17:03:00,16,Passaic,1611,Ringwood Boro,,Cupsaw Dr,1,1,0,0,0,2026-12-01 05:27:31
+2026,14942,2026-11-27,17:03:00,16,Passaic,1611,Ringwood Boro,,Carletondale Rd,1,1,0,0,0,2026-12-02 12:49:57
+2026,14950,2026-11-26,00:26:00,09,Hudson,0912,West New York Town,,60th Street,1,0,0,1,0,2026-12-02 12:49:57
 2026,14940,2026-11-25,12:09:00,02,Bergen,0217,Fair Lawn Boro,507,County 507,1,0,0,1,0,2026-11-26 23:27:30
 2026,14939,2026-11-24,12:49:00,09,Hudson,0906,Jersey City,,Garfield Avenue,1,1,0,0,0,2026-11-26 23:27:30
 2026,14936,2026-11-23,00:59:00,12,Middlesex,1202,Cranbury Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-11-24 01:58:43
@@ -232,7 +237,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14687,2026-07-01,09:50:00,21,Warren,2116,Mansfield Twsp,,Janes Chapel Rd,1,1,0,0,0,2026-07-11 15:51:53
 2026,14672,2026-06-30,21:29:00,02,Bergen,0249,Ridgefield Boro,1,State Highway 1,1,0,0,1,0,2026-07-02 16:46:40
 2026,14668,2026-06-29,02:17:00,06,Cumberland,0614,Vineland City,47,State Highway 47 MP 45,1,1,0,0,0,2026-06-30 17:03:04
-2026,14664,2026-06-27,20:31:00,18,Somerset,1806,Bridgewater Twsp,22,State Highway 22 MP 34.6,1,1,0,0,0,2026-06-29 17:32:44
+2026,14664,2026-06-27,20:31:00,18,Somerset,1806,Bridgewater Twsp,22,State Highway 22 MP 34.6,1,1,0,0,0,2026-12-02 12:49:57
 2026,14688,2026-06-27,10:26:00,06,Cumberland,0614,Vineland City,,N. Delsea Dr,1,1,0,0,0,2026-07-13 17:10:14
 2026,14665,2026-06-26,09:34:00,17,Salem,1707,Oldmans Twsp,295,Interstate 295 MP 7.2,1,1,0,0,0,2026-06-29 17:32:44
 2026,14666,2026-06-26,03:42:00,07,Essex,0714,Newark City,,Empire St,1,0,0,1,0,2026-06-29 17:32:44
@@ -321,7 +326,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14563,2026-05-05,14:11:00,02,Bergen,0219,Fort Lee Boro,29,County 29 MP 2.33,1,0,0,1,0,2026-05-08 16:11:10
 2026,14556,2026-05-04,21:26:00,14,Morris,1427,Mount Olive Twsp,206,State Highway 206 MP 92.6,1,1,0,0,0,2026-05-05 16:21:42
 2026,14560,2026-05-04,15:09:00,16,Passaic,1616,Woodland Park Boro,632,County 632 MP 1.45,1,0,0,1,0,2026-11-18 22:27:18
-2026,14558,2026-05-03,20:30:00,03,Burlington,0325,Mount Laurel Twsp,607,County 607 MP 2.5,1,0,0,1,0,2026-11-25 23:27:20
+2026,14558,2026-05-03,20:30:00,03,Burlington,0325,Mount Laurel Twsp,607,County 607 MP 2.5,1,0,0,1,0,2026-12-02 12:49:57
 2026,14555,2026-05-02,12:57:00,16,Passaic,1607,Passaic City,611,County 611 MP 3.41,1,1,0,0,0,2026-11-11 21:42:45
 2026,14553,2026-05-01,21:58:00,16,Passaic,1602,Clifton City,611,County 611 MP .4,1,1,0,0,0,2026-11-11 21:42:45
 2026,14554,2026-05-01,21:23:00,09,Hudson,0906,Jersey City,,Pacific Ave,1,0,0,1,0,2026-10-22 19:01:28
