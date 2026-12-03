@@ -1,5 +1,7 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
-2026,14951,2026-11-30,17:36:00,13,Monmouth,1328,Marlboro Twsp,9,State Highway 9 (Truck (Rt. 1 and 9 Only)) MP 119.9,1,0,0,1,0,2026-12-02 12:49:57
+2026,14955,2026-12-02,07:22:00,08,Gloucester,0811,Monroe Twsp,322,State Highway 322 (Freeway) MP 31.61,1,1,0,0,0,2026-12-03 16:59:08
+2026,14951,2026-11-30,17:36:00,13,Monmouth,1328,Marlboro Twsp,9,State Highway 9 MP 119.9,1,0,0,1,0,2026-12-03 16:59:08
+2026,14954,2026-11-30,06:53:00,12,Middlesex,1205,Edison Twsp,,GROVE AVE,1,1,0,0,0,2026-12-03 16:59:08
 2026,14947,2026-11-30,03:25:00,07,Essex,0714,Newark City,78,Interstate 78,1,0,0,1,0,2026-12-02 12:49:57
 2026,14946,2026-11-29,20:40:00,07,Essex,0714,Newark City,27,State Highway 27,1,0,0,1,0,2026-12-01 05:27:31
 2026,14948,2026-11-29,18:52:00,12,Middlesex,1213,Monroe Twsp,,Avenue K,1,0,0,1,0,2026-12-02 12:49:57
@@ -9,9 +11,11 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14949,2026-11-28,14:43:00,09,Hudson,0907,Kearny Town,7,State Highway 7,1,1,0,0,0,2026-12-02 12:49:57
 2026,14943,2026-11-27,22:25:00,07,Essex,0714,Newark City,21,State Highway 21,1,0,0,1,0,2026-12-01 05:27:31
 2026,14942,2026-11-27,17:03:00,16,Passaic,1611,Ringwood Boro,,Carletondale Rd,1,1,0,0,0,2026-12-02 12:49:57
-2026,14950,2026-11-26,00:26:00,09,Hudson,0912,West New York Town,,60th Street,1,0,0,1,0,2026-12-02 12:49:57
+2026,14952,2026-11-26,01:55:00,02,Bergen,0204,Bogota Boro,,River Rd,1,1,0,0,0,2026-12-03 16:59:08
+2026,14950,2026-11-26,00:26:00,09,Hudson,0912,West New York Town,,60th St,1,0,0,1,0,2026-12-03 16:59:08
 2026,14940,2026-11-25,12:09:00,02,Bergen,0217,Fair Lawn Boro,507,County 507,1,0,0,1,0,2026-11-26 23:27:30
 2026,14939,2026-11-24,12:49:00,09,Hudson,0906,Jersey City,,Garfield Avenue,1,1,0,0,0,2026-11-26 23:27:30
+2026,14956,2026-11-24,06:17:00,13,Monmouth,1331,Middletown Twsp,35,State Highway 35,1,0,0,1,0,2026-12-03 16:59:08
 2026,14936,2026-11-23,00:59:00,12,Middlesex,1202,Cranbury Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-11-24 01:58:43
 2026,14935,2026-11-22,12:47:00,12,Middlesex,1215,North Brunswick Tws,,Society Way,1,1,0,0,0,2026-11-24 01:58:43
 2026,14934,2026-11-21,19:07:00,15,Ocean,1507,Toms River,9,State Highway 9,1,0,0,1,0,2026-11-22 20:54:28
@@ -20,6 +24,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14931,2026-11-18,08:29:00,17,Salem,1713,Carneys Point Twsp,95,New Jersey Turnpike,1,0,1,0,0,2026-11-19 22:32:32
 2026,14930,2026-11-17,18:27:00,19,Sussex,1911,Hardyston Twsp,94,State Highway 94 MP 33.8,1,0,0,1,0,2026-11-19 22:32:32
 2026,14929,2026-11-17,15:26:00,13,Monmouth,1304,Colts Neck Twsp,18,State Highway 18 MP 17.8,1,1,0,0,0,2026-11-19 22:32:32
+2026,14953,2026-11-17,15:16:00,18,Somerset,1808,Franklin Twsp,514,County 514,1,0,1,0,0,2026-12-03 16:59:08
 2026,14927,2026-11-15,17:46:00,15,Ocean,1512,Lacey Twsp,614,County 614,1,0,0,1,0,2026-11-16 23:37:35
 2026,14928,2026-11-13,04:36:00,04,Camden,0421,Lawnside Boro,30,State Highway 30,1,0,0,1,0,2026-11-17 22:45:17
 2026,14921,2026-11-11,23:50:00,12,Middlesex,1202,Cranbury Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-11-12 21:41:48
@@ -335,7 +340,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14550,2026-04-30,13:55:00,15,Ocean,1511,Jackson Twsp,54,County 54,1,1,0,0,0,2026-05-01 15:54:07
 2026,14551,2026-04-30,11:19:00,02,Bergen,0250,Ridgefield Park Tws,95,New Jersey Turnpike MP 118.3,1,1,0,0,0,2026-09-18 18:01:51
 2026,14549,2026-04-29,15:03:00,13,Monmouth,1339,Hazlet Boro,35,State Highway 35,1,1,0,0,0,2026-05-01 15:54:07
-2026,14568,2026-04-27,19:30:00,01,Atlantic,0102,Atlantic City,,Atlantic Ave,1,1,0,0,0,2026-05-13 17:14:04
+2026,14568,2026-04-27,19:30:00,01,Atlantic,0102,Atlantic City,,Atlantic Ave,1,1,0,0,0,2026-12-03 16:59:08
 2026,14544,2026-04-27,14:14:00,07,Essex,0714,Newark City,,Irvington Ave,1,0,0,1,0,2026-04-28 16:49:04
 2026,14545,2026-04-26,12:01:00,11,Mercer,1110,Princeton,,Terhune Road,1,0,0,0,1,2026-04-29 16:26:00
 2026,14548,2026-04-25,11:30:00,09,Hudson,0909,Secaucus Town,681,County 681 MP 5.25,1,1,0,0,0,2026-09-07 18:57:54
@@ -463,7 +468,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14383,2026-01-16,18:36:00,07,Essex,0703,Caldwell Boro,506,County 506 MP 2.31,1,0,0,1,0,2026-11-13 21:08:50
 2026,14379,2026-01-16,06:44:00,04,Camden,0436,Winslow Twsp,705,County 705 MP 2.84,1,0,0,1,0,2026-07-21 16:20:14
 2026,14378,2026-01-15,19:38:00,01,Atlantic,0112,Hamilton Twsp,40,State Highway 40 MP 48.5,1,0,0,1,0,2026-04-10 15:49:42
-2026,14393,2026-01-13,18:01:00,12,Middlesex,1205,Edison Twsp,,Oakwood Ave,1,0,0,1,0,2026-02-19 15:23:13
+2026,14393,2026-01-13,18:01:00,12,Middlesex,1205,Edison Twsp,657,County 657 MP 1.1,1,0,0,1,0,2026-12-03 16:59:08
 2026,14371,2026-01-11,11:57:00,15,Ocean,1506,Brick Twsp,,Lagoon Dr West,1,0,0,1,0,2026-02-19 15:23:13
 2026,14372,2026-01-11,06:45:00,02,Bergen,0202,Alpine Boro,445,Palisades Interstate Parkway,1,1,0,0,0,2026-02-19 15:23:13
 2026,14375,2026-01-11,03:02:00,04,Camden,0414,Gloucester City,76,Interstate 76 MP 3,1,0,0,1,0,2026-07-21 16:20:14

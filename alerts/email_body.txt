@@ -1,16 +1,17 @@
-RUNDATE: Tue Dec 01 10:00:01 EST 2026
+RUNDATE: Thu Dec 03 10:00:01 EST 2026
 
 New crashes: 5
-Updated crashes: 3
+Updated crashes: 4
 
 NEW:
-  - ACCID 14951 | 11/30/2026 5:36 PM | Marlboro Twsp, Monmouth | 9 | State Highway 9 (Truck (Rt. 1 and 9 Only)) MP 119.9 | Killed: Pedestrian (1)
-  - ACCID 14947 | 11/30/2026 3:25 AM | Newark City, Essex | 78 | Interstate 78 | Killed: Pedestrian (1)
-  - ACCID 14948 | 11/29/2026 6:52 PM | Monroe Twsp, Middlesex | None | Avenue K | Killed: Pedestrian (1)
-  - ACCID 14949 | 11/28/2026 2:43 PM | Kearny Town, Hudson | 7 | State Highway 7 | Killed: Driver (1)
-  - ACCID 14950 | 11/26/2026 12:26 AM | West New York Town, Hudson | None | 60th Street | Killed: Pedestrian (1)
+  - ACCID 14955 | 12/02/2026 7:22 AM | Monroe Twsp, Gloucester | 322 | State Highway 322 (Freeway) MP 31.61 | Killed: Driver (1)
+  - ACCID 14954 | 11/30/2026 6:53 AM | Edison Twsp, Middlesex | None | GROVE AVE | Killed: Driver (1)
+  - ACCID 14952 | 11/26/2026 1:55 AM | Bogota Boro, Bergen | None | River Rd | Killed: Driver (1)
+  - ACCID 14956 | 11/24/2026 6:17 AM | Middletown Twsp, Monmouth | 35 | State Highway 35 | Killed: Pedestrian (1)
+  - ACCID 14953 | 11/17/2026 3:16 PM | Franklin Twsp, Somerset | 514 | County 514 | Killed: Passenger (1)
 
 UPDATED:
-  - ACCID 14942 | 11/27/2026 5:03 PM | Ringwood Boro, Passaic | None | Carletondale Rd | Killed: Driver (1)
-  - ACCID 14664 | 06/27/2026 8:31 PM | Bridgewater Twsp, Somerset | 22 | State Highway 22 MP 34.6 | Killed: Driver (1)
-  - ACCID 14558 | 05/03/2026 8:30 PM | Mount Laurel Twsp, Burlington | 607 | County 607 MP 2.5 | Killed: Pedestrian (1)
+  - ACCID 14951 | 11/30/2026 5:36 PM | Marlboro Twsp, Monmouth | 9 | State Highway 9 MP 119.9 | Killed: Pedestrian (1)
+  - ACCID 14950 | 11/26/2026 12:26 AM | West New York Town, Hudson | None | 60th St | Killed: Pedestrian (1)
+  - ACCID 14568 | 04/27/2026 7:30 PM | Atlantic City, Atlantic | None | Atlantic Ave | Killed: Driver (1)
+  - ACCID 14393 | 01/13/2026 6:01 PM | Edison Twsp, Middlesex | 657 | County 657 MP 1.1 | Killed: Pedestrian (1)
