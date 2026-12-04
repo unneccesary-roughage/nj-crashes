@@ -1,17 +1,13 @@
-RUNDATE: Thu Dec 03 10:00:01 EST 2026
+RUNDATE: Fri Dec 04 10:00:03 EST 2026
 
-New crashes: 5
+New crashes: 1
 Updated crashes: 4
 
 NEW:
-  - ACCID 14955 | 12/02/2026 7:22 AM | Monroe Twsp, Gloucester | 322 | State Highway 322 (Freeway) MP 31.61 | Killed: Driver (1)
-  - ACCID 14954 | 11/30/2026 6:53 AM | Edison Twsp, Middlesex | None | GROVE AVE | Killed: Driver (1)
-  - ACCID 14952 | 11/26/2026 1:55 AM | Bogota Boro, Bergen | None | River Rd | Killed: Driver (1)
-  - ACCID 14956 | 11/24/2026 6:17 AM | Middletown Twsp, Monmouth | 35 | State Highway 35 | Killed: Pedestrian (1)
-  - ACCID 14953 | 11/17/2026 3:16 PM | Franklin Twsp, Somerset | 514 | County 514 | Killed: Passenger (1)
+  - ACCID 14957 | 12/03/2026 12:57 PM | Mansfield Twsp, Burlington | 206 | State Highway 206 MP 32 | Killed: Driver (1)
 
 UPDATED:
-  - ACCID 14951 | 11/30/2026 5:36 PM | Marlboro Twsp, Monmouth | 9 | State Highway 9 MP 119.9 | Killed: Pedestrian (1)
-  - ACCID 14950 | 11/26/2026 12:26 AM | West New York Town, Hudson | None | 60th St | Killed: Pedestrian (1)
-  - ACCID 14568 | 04/27/2026 7:30 PM | Atlantic City, Atlantic | None | Atlantic Ave | Killed: Driver (1)
-  - ACCID 14393 | 01/13/2026 6:01 PM | Edison Twsp, Middlesex | 657 | County 657 MP 1.1 | Killed: Pedestrian (1)
+  - ACCID 14955 | 12/02/2026 7:22 AM | Monroe Twsp, Gloucester | 322 | State Highway 322 MP 31.61 | Killed: Driver (1)
+  - ACCID 14954 | 11/30/2026 6:53 AM | Edison Twsp, Middlesex | None | Grove Ave | Killed: Driver (1)
+  - ACCID 14701 | 07/17/2026 9:26 PM | Clifton City, Passaic | None | Shafto St | Killed: Pedestrian (1)
+  - ACCID 14389 | 01/05/2026 5:40 PM | South Toms River Bo, Ocean | 166 | State Highway 166 MP .97 | Killed: Driver (1)

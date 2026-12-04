@@ -1,14 +1,14 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
-2026,14955,2026-12-02,07:22:00,08,Gloucester,0811,Monroe Twsp,322,State Highway 322 (Freeway) MP 31.61,1,1,0,0,0,2026-12-03 16:59:08
+2026,14957,2026-12-03,12:57:00,03,Burlington,0319,Mansfield Twsp,206,State Highway 206 MP 32,1,1,0,0,0,2026-12-04 22:17:20
+2026,14955,2026-12-02,07:22:00,08,Gloucester,0811,Monroe Twsp,322,State Highway 322 MP 31.61,1,1,0,0,0,2026-12-04 22:17:20
 2026,14951,2026-11-30,17:36:00,13,Monmouth,1328,Marlboro Twsp,9,State Highway 9 MP 119.9,1,0,0,1,0,2026-12-03 16:59:08
-2026,14954,2026-11-30,06:53:00,12,Middlesex,1205,Edison Twsp,,GROVE AVE,1,1,0,0,0,2026-12-03 16:59:08
+2026,14954,2026-11-30,06:53:00,12,Middlesex,1205,Edison Twsp,,Grove Ave,1,1,0,0,0,2026-12-04 22:17:20
 2026,14947,2026-11-30,03:25:00,07,Essex,0714,Newark City,78,Interstate 78,1,0,0,1,0,2026-12-02 12:49:57
 2026,14946,2026-11-29,20:40:00,07,Essex,0714,Newark City,27,State Highway 27,1,0,0,1,0,2026-12-01 05:27:31
 2026,14948,2026-11-29,18:52:00,12,Middlesex,1213,Monroe Twsp,,Avenue K,1,0,0,1,0,2026-12-02 12:49:57
 2026,14945,2026-11-29,12:09:00,03,Burlington,0330,Pemberton Twsp,,Choctaw Dr,1,1,0,0,0,2026-12-01 05:27:31
 2026,14944,2026-11-29,05:27:00,07,Essex,0714,Newark City,,McClellan St,1,0,0,1,0,2026-12-01 05:27:31
 2026,14941,2026-11-29,00:00:00,12,Middlesex,1204,East Brunswick Twsp,18,State Highway 18,1,1,0,0,0,2026-11-29 21:59:34
-2026,14949,2026-11-28,14:43:00,09,Hudson,0907,Kearny Town,7,State Highway 7,1,1,0,0,0,2026-12-02 12:49:57
 2026,14943,2026-11-27,22:25:00,07,Essex,0714,Newark City,21,State Highway 21,1,0,0,1,0,2026-12-01 05:27:31
 2026,14942,2026-11-27,17:03:00,16,Passaic,1611,Ringwood Boro,,Carletondale Rd,1,1,0,0,0,2026-12-02 12:49:57
 2026,14952,2026-11-26,01:55:00,02,Bergen,0204,Bogota Boro,,River Rd,1,1,0,0,0,2026-12-03 16:59:08
@@ -213,7 +213,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14705,2026-07-18,13:23:00,08,Gloucester,0820,West Deptford Twsp,642,County 642,1,1,0,0,0,2026-07-21 16:20:14
 2026,14702,2026-07-18,07:13:00,12,Middlesex,1225,Woodbridge Twsp,440,State Highway 440,1,1,0,0,0,2026-07-20 16:21:28
 2026,14706,2026-07-18,01:50:00,09,Hudson,0908,North Bergen Twsp,1,State Highway 1,1,1,0,0,0,2026-07-21 16:20:14
-2026,14701,2026-07-17,21:26:00,16,Passaic,1602,Clifton City,,Shafto St,1,0,0,1,0,2026-07-18 15:52:29
+2026,14701,2026-07-17,21:26:00,16,Passaic,1602,Clifton City,,Shafto St,1,0,0,1,0,2026-12-04 22:17:20
 2026,14698,2026-07-15,20:35:00,18,Somerset,1808,Franklin Twsp,514,County 514,1,0,0,1,0,2026-07-16 16:14:30
 2026,14697,2026-07-15,14:43:00,01,Atlantic,0108,Egg Harbor Twsp,559,County 559 MP 2.45,1,1,0,0,0,2026-08-05 16:28:46
 2026,14696,2026-07-15,11:06:00,02,Bergen,0219,Fort Lee Boro,56,County 56 MP 4.4,1,0,0,1,0,2026-07-16 16:14:30
@@ -477,7 +477,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14380,2026-01-08,15:33:00,09,Hudson,0904,Harrison Town,,Woodland Drive,1,0,0,1,0,2026-06-19 17:16:07
 2026,14365,2026-01-07,21:20:00,15,Ocean,1506,Brick Twsp,66,County 66 MP .82,1,1,0,0,0,2026-02-19 15:23:13
 2026,14363,2026-01-07,09:37:00,13,Monmouth,1316,Freehold Twsp,524,County 524,1,0,1,0,0,2026-02-19 15:23:13
-2026,14389,2026-01-05,17:40:00,15,Ocean,1529,South Toms River Bo,166,State Highway 166,1,1,0,0,0,2026-02-19 15:23:13
+2026,14389,2026-01-05,17:40:00,15,Ocean,1529,South Toms River Bo,166,State Highway 166 MP .97,1,1,0,0,0,2026-12-04 22:17:20
 2026,14360,2026-01-05,11:40:00,01,Atlantic,0112,Hamilton Twsp,40,State Highway 40 MP 48.73,1,1,0,0,0,2026-04-10 15:49:42
 2026,14359,2026-01-05,02:08:00,16,Passaic,1612,Totowa Boro,80,Interstate 80,2,1,1,0,0,2026-02-19 15:23:13
 2026,14358,2026-01-04,21:50:00,14,Morris,1429,Parsippany-Troy Hil,46,State Highway 46,1,0,0,1,0,2026-02-19 15:23:13
