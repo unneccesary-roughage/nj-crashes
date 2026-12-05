@@ -1,13 +1,10 @@
-RUNDATE: Fri Dec 04 10:00:03 EST 2026
+RUNDATE: Sat Dec 05 10:00:03 EST 2026
 
 New crashes: 1
-Updated crashes: 4
+Updated crashes: 1
 
 NEW:
-  - ACCID 14957 | 12/03/2026 12:57 PM | Mansfield Twsp, Burlington | 206 | State Highway 206 MP 32 | Killed: Driver (1)
+  - ACCID 14958 | 12/04/2026 7:14 AM | Orange City, Essex | None | Scottland Rd | Killed: Passenger (1)
 
 UPDATED:
-  - ACCID 14955 | 12/02/2026 7:22 AM | Monroe Twsp, Gloucester | 322 | State Highway 322 MP 31.61 | Killed: Driver (1)
-  - ACCID 14954 | 11/30/2026 6:53 AM | Edison Twsp, Middlesex | None | Grove Ave | Killed: Driver (1)
-  - ACCID 14701 | 07/17/2026 9:26 PM | Clifton City, Passaic | None | Shafto St | Killed: Pedestrian (1)
-  - ACCID 14389 | 01/05/2026 5:40 PM | South Toms River Bo, Ocean | 166 | State Highway 166 MP .97 | Killed: Driver (1)
+  - ACCID 14404 | 02/06/2026 2:07 PM | Jackson Twsp, Ocean | 571 | County 571 MP 18.16 | Killed: Driver (1)
