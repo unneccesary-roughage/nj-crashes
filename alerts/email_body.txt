@@ -1,10 +1,8 @@
-RUNDATE: Sat Dec 05 10:00:03 EST 2026
+RUNDATE: Sun Dec 06 10:00:01 EST 2026
 
-New crashes: 1
-Updated crashes: 1
+New crashes: 2
+Updated crashes: 0
 
 NEW:
-  - ACCID 14958 | 12/04/2026 7:14 AM | Orange City, Essex | None | Scottland Rd | Killed: Passenger (1)
-
-UPDATED:
-  - ACCID 14404 | 02/06/2026 2:07 PM | Jackson Twsp, Ocean | 571 | County 571 MP 18.16 | Killed: Driver (1)
+  - ACCID 14960 | 12/05/2026 2:40 PM | Hamilton Twsp, Atlantic | 552 | County 552 (Spur (County Routes Only)) MP 22.94 | Killed: Driver (1)
+  - ACCID 14959 | 12/04/2026 9:36 AM | Toms River, Ocean | None | 1 rt 37 w | Killed: Pedestrian (1)

@@ -1,4 +1,6 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14960,2026-12-05,14:40:00,01,Atlantic,0112,Hamilton Twsp,552,County 552 (Spur (County Routes Only)) MP 22.94,1,1,0,0,0,2026-12-06 22:13:32
+2026,14959,2026-12-04,09:36:00,15,Ocean,1507,Toms River,,1 rt 37 w,1,0,0,1,0,2026-12-06 22:13:32
 2026,14958,2026-12-04,07:14:00,07,Essex,0717,Orange City,,Scottland Rd,1,0,1,0,0,2026-12-05 22:07:41
 2026,14957,2026-12-03,12:57:00,03,Burlington,0319,Mansfield Twsp,206,State Highway 206 MP 32,1,1,0,0,0,2026-12-04 22:17:20
 2026,14955,2026-12-02,07:22:00,08,Gloucester,0811,Monroe Twsp,322,State Highway 322 MP 31.61,1,1,0,0,0,2026-12-04 22:17:20
