@@ -1,8 +1,11 @@
-RUNDATE: Sun Dec 06 10:00:01 EST 2026
+RUNDATE: Mon Dec 07 10:00:02 EST 2026
 
-New crashes: 2
-Updated crashes: 0
+New crashes: 1
+Updated crashes: 2
 
 NEW:
-  - ACCID 14960 | 12/05/2026 2:40 PM | Hamilton Twsp, Atlantic | 552 | County 552 (Spur (County Routes Only)) MP 22.94 | Killed: Driver (1)
-  - ACCID 14959 | 12/04/2026 9:36 AM | Toms River, Ocean | None | 1 rt 37 w | Killed: Pedestrian (1)
+  - ACCID 14961 | 12/05/2026 7:02 PM | Sussex Boro, Sussex | 23 | State Highway 23 MP 40.2 | Killed: Driver (1)
+
+UPDATED:
+  - ACCID 14960 | 12/05/2026 2:40 PM | Hamilton Twsp, Atlantic | 552 | County 552 MP 22.94 | Killed: Driver (1)
+  - ACCID 14959 | 12/04/2026 9:36 AM | Toms River, Ocean | None | 1 SH 37 | Killed: Pedestrian (1)
