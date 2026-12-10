@@ -1,9 +1,7 @@
-RUNDATE: Tue Dec 08 10:00:03 EST 2026
+RUNDATE: Wed Dec 09 10:00:03 EST 2026
 
 New crashes: 0
-Updated crashes: 3
+Updated crashes: 1
 
 UPDATED:
-  - ACCID 14608 | 05/31/2026 10:59 PM | Maple Shade Twsp, Burlington | 73 | State Highway 73 MP 28.36 | Killed: Passenger (1)
-  - ACCID 14452 | 03/10/2026 10:45 AM | Elk Twsp, Gloucester | 609 | County 609 | Killed: Driver (1)
-  - ACCID 14404 | 02/06/2026 4:06 PM | Jackson Twsp, Ocean | 571 | County 571 MP 18.16 | Killed: Driver (1)
+  - ACCID 14452 | 03/10/2026 10:45 AM | Elk Twsp, Gloucester | 609 | County 609 MP 1.8 | Killed: Driver (1)
