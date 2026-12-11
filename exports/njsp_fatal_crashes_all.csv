@@ -1,4 +1,6 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14963,2026-12-09,15:33:00,14,Morris,1429,Parsippany-Troy Hil,,2467 RT 10 East,1,1,0,0,0,2026-12-11 07:25:46
+2026,14962,2026-12-08,20:05:00,10,Hunterdon,1022,Readington Twsp,22,State Highway 22 MP 23.66,1,1,0,0,0,2026-12-11 07:25:46
 2026,14961,2026-12-05,19:02:00,19,Sussex,1921,Sussex Boro,23,State Highway 23 MP 40.2,1,1,0,0,0,2026-12-08 03:57:37
 2026,14960,2026-12-05,14:40:00,01,Atlantic,0112,Hamilton Twsp,552,County 552 MP 22.94,1,1,0,0,0,2026-12-08 03:57:37
 2026,14959,2026-12-04,09:36:00,15,Ocean,1507,Toms River,,1 SH 37,1,0,0,1,0,2026-12-08 03:57:37
@@ -376,7 +378,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14504,2026-04-01,12:22:00,04,Camden,0416,Haddon Twsp,636,County 636 MP 2.1,1,0,0,0,1,2026-07-14 16:10:22
 2026,14497,2026-04-01,04:19:00,14,Morris,1436,Roxbury Twsp,80,Interstate 80 MP 31.74,1,1,0,0,0,2026-10-28 20:02:34
 2026,14496,2026-03-31,19:29:00,12,Middlesex,1214,New Brunswick City,693,County 693,1,1,0,0,0,2026-04-02 15:57:59
-2026,14492,2026-03-30,20:27:00,08,Gloucester,0802,Deptford Twsp,47,State Highway 47,1,0,0,0,1,2026-03-31 16:03:49
+2026,14492,2026-03-30,20:27:00,08,Gloucester,0802,Deptford Twsp,47,State Highway 47 MP 70.5,1,0,0,0,1,2026-12-11 07:25:46
 2026,14488,2026-03-29,07:29:00,07,Essex,0714,Newark City,21,State Highway 21 MP 1.31,1,1,0,0,0,2026-11-12 21:41:48
 2026,14484,2026-03-29,02:58:00,20,Union,2019,Union Twsp,22,State Highway 22 MP 56.4,1,1,0,0,0,2026-03-30 16:07:06
 2026,14487,2026-03-28,06:12:00,13,Monmouth,1331,Middletown Twsp,444,Garden State Parkway,1,1,0,0,0,2026-04-15 16:02:30
