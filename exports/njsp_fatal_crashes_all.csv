@@ -1,6 +1,10 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14965,2026-12-09,17:35:00,19,Sussex,1911,Hardyston Twsp,,Wits End Rd,1,0,0,1,0,2026-12-12 07:21:39
 2026,14963,2026-12-09,15:33:00,14,Morris,1429,Parsippany-Troy Hil,,2467 RT 10 East,1,1,0,0,0,2026-12-11 07:25:46
+2026,14966,2026-12-09,13:55:00,13,Monmouth,1326,Manalapan Twsp,,Briarheath Ave,1,1,0,0,0,2026-12-12 07:21:39
 2026,14962,2026-12-08,20:05:00,10,Hunterdon,1022,Readington Twsp,22,State Highway 22 MP 23.66,1,1,0,0,0,2026-12-11 07:25:46
+2026,14967,2026-12-08,18:29:00,19,Sussex,1922,Vernon Twsp,517,County 517,1,1,0,0,0,2026-12-12 07:21:39
+2026,14969,2026-12-05,21:50:00,03,Burlington,0339,Woodland Twsp,,Mount Misery Rd,1,1,0,0,0,2026-12-12 07:21:39
 2026,14961,2026-12-05,19:02:00,19,Sussex,1921,Sussex Boro,23,State Highway 23 MP 40.2,1,1,0,0,0,2026-12-08 03:57:37
 2026,14960,2026-12-05,14:40:00,01,Atlantic,0112,Hamilton Twsp,552,County 552 MP 22.94,1,1,0,0,0,2026-12-08 03:57:37
 2026,14959,2026-12-04,09:36:00,15,Ocean,1507,Toms River,,1 SH 37,1,0,0,1,0,2026-12-08 03:57:37
@@ -436,13 +440,13 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14429,2026-02-23,21:45:00,18,Somerset,1806,Bridgewater Twsp,287,Interstate 287 MP 14.4,1,0,0,1,0,2026-10-09 19:58:32
 2026,14427,2026-02-22,04:02:00,12,Middlesex,1205,Edison Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-02-23 16:36:28
 2026,14426,2026-02-21,21:09:00,20,Union,2004,Elizabeth City,95,New Jersey Turnpike MP 100.5,1,0,0,1,0,2026-07-28 16:38:05
-2026,14446,2026-02-21,15:31:00,15,Ocean,1517,Long Beach Twsp,607,County 607,1,1,0,0,0,2026-03-07 15:42:28
+2026,14446,2026-02-21,15:31:00,15,Ocean,1517,Long Beach Twsp,607,County 607 MP 7,1,1,0,0,0,2026-12-12 07:21:39
 2026,14425,2026-02-21,02:17:00,03,Burlington,0338,Westampton Twsp,95,New Jersey Turnpike,3,1,2,0,0,2026-02-23 16:36:28
 2026,14424,2026-02-19,23:58:00,12,Middlesex,1225,Woodbridge Twsp,1,State Highway 1 MP 35.13,1,0,1,0,0,2026-10-17 17:43:46
 2026,14422,2026-02-18,22:36:00,12,Middlesex,1225,Woodbridge Twsp,27,State Highway 27 MP 25.45,1,1,0,0,0,2026-11-26 23:27:30
 2026,14419,2026-02-16,09:14:00,06,Cumberland,0614,Vineland City,47,State Highway 47,1,1,0,0,0,2026-02-19 15:23:13
 2026,14431,2026-02-15,22:46:00,20,Union,2013,Rahway City,1,State Highway 1,1,1,0,0,0,2026-02-26 16:12:44
-2026,14415,2026-02-15,02:02:00,15,Ocean,1511,Jackson Twsp,641,County 641,2,1,1,0,0,2026-02-19 15:23:13
+2026,14415,2026-02-15,00:08:00,15,Ocean,1511,Jackson Twsp,12,County 12 MP .79,2,1,1,0,0,2026-12-12 07:21:39
 2026,14411,2026-02-11,20:32:00,07,Essex,0714,Newark City,601,County 601 MP 1.61,1,0,0,1,0,2026-11-10 21:09:48
 2026,14449,2026-02-11,12:58:00,18,Somerset,1821,Watchung Boro,655,County 655,1,1,0,0,0,2026-03-10 15:57:26
 2026,14409,2026-02-11,08:54:00,09,Hudson,0909,Secaucus Town,95,New Jersey Turnpike,1,0,0,1,0,2026-02-19 15:23:13

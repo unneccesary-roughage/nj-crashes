@@ -1,11 +1,14 @@
-RUNDATE: Thu Dec 10 10:00:01 EST 2026
+RUNDATE: Fri Dec 11 10:00:01 EST 2026
 
-New crashes: 2
-Updated crashes: 1
+New crashes: 4
+Updated crashes: 2
 
 NEW:
-  - ACCID 14963 | 12/09/2026 3:33 PM | Parsippany-Troy Hil, Morris | None | 2467 RT 10 East | Killed: Driver (1)
-  - ACCID 14962 | 12/08/2026 8:05 PM | Readington Twsp, Hunterdon | 22 | State Highway 22 MP 23.66 | Killed: Driver (1)
+  - ACCID 14965 | 12/09/2026 5:35 PM | Hardyston Twsp, Sussex | None | Wits End Rd | Killed: Pedestrian (1)
+  - ACCID 14966 | 12/09/2026 1:55 PM | Manalapan Twsp, Monmouth | None | Briarheath Ave | Killed: Driver (1)
+  - ACCID 14967 | 12/08/2026 6:29 PM | Vernon Twsp, Sussex | 517 | County 517 | Killed: Driver (1)
+  - ACCID 14969 | 12/05/2026 9:50 PM | Woodland Twsp, Burlington | None | Mount Misery Rd | Killed: Driver (1)
 
 UPDATED:
-  - ACCID 14492 | 03/30/2026 8:27 PM | Deptford Twsp, Gloucester | 47 | State Highway 47 MP 70.5 | Killed: Pedalcyclist (1)
+  - ACCID 14446 | 02/21/2026 3:31 PM | Long Beach Twsp, Ocean | 607 | County 607 MP 7 | Killed: Driver (1)
+  - ACCID 14415 | 02/15/2026 12:08 AM | Jackson Twsp, Ocean | 12 | County 12 MP .79 | Killed: Driver (1), Passenger (1)
