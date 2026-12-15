@@ -1,9 +1,11 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14971,2026-12-13,09:53:00,01,Atlantic,0105,Buena Vista Twsp,54,State Highway 54,1,1,0,0,0,2026-12-15 11:48:00
 2026,14965,2026-12-09,17:35:00,19,Sussex,1911,Hardyston Twsp,,Wits End Rd,1,0,0,1,0,2026-12-12 07:21:39
 2026,14963,2026-12-09,15:33:00,14,Morris,1429,Parsippany-Troy Hil,,2467 RT 10 East,1,1,0,0,0,2026-12-11 07:25:46
 2026,14966,2026-12-09,13:55:00,13,Monmouth,1326,Manalapan Twsp,,Briarheath Ave,1,1,0,0,0,2026-12-12 07:21:39
 2026,14962,2026-12-08,20:05:00,10,Hunterdon,1022,Readington Twsp,22,State Highway 22 MP 23.66,1,1,0,0,0,2026-12-11 07:25:46
 2026,14967,2026-12-08,18:29:00,19,Sussex,1922,Vernon Twsp,517,County 517,1,1,0,0,0,2026-12-12 07:21:39
+2026,14972,2026-12-06,18:21:00,21,Warren,2119,Phillipsburg To,,Roseberry St,1,1,0,0,0,2026-12-15 11:48:00
 2026,14969,2026-12-05,21:50:00,03,Burlington,0339,Woodland Twsp,,Mount Misery Rd,1,1,0,0,0,2026-12-12 07:21:39
 2026,14961,2026-12-05,19:02:00,19,Sussex,1921,Sussex Boro,23,State Highway 23 MP 40.2,1,1,0,0,0,2026-12-08 03:57:37
 2026,14960,2026-12-05,14:40:00,01,Atlantic,0112,Hamilton Twsp,552,County 552 MP 22.94,1,1,0,0,0,2026-12-08 03:57:37
@@ -20,7 +22,6 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14944,2026-11-29,05:27:00,07,Essex,0714,Newark City,,McClellan St,1,0,0,1,0,2026-12-01 05:27:31
 2026,14941,2026-11-29,00:00:00,12,Middlesex,1204,East Brunswick Twsp,18,State Highway 18,1,1,0,0,0,2026-11-29 21:59:34
 2026,14943,2026-11-27,22:25:00,07,Essex,0714,Newark City,21,State Highway 21,1,0,0,1,0,2026-12-01 05:27:31
-2026,14942,2026-11-27,17:03:00,16,Passaic,1611,Ringwood Boro,,Carletondale Rd,1,1,0,0,0,2026-12-02 12:49:57
 2026,14952,2026-11-26,01:55:00,02,Bergen,0204,Bogota Boro,,River Rd,1,1,0,0,0,2026-12-03 16:59:08
 2026,14950,2026-11-26,00:26:00,09,Hudson,0912,West New York Town,,60th St,1,0,0,1,0,2026-12-03 16:59:08
 2026,14940,2026-11-25,12:09:00,02,Bergen,0217,Fair Lawn Boro,507,County 507,1,0,0,1,0,2026-11-26 23:27:30
@@ -66,6 +67,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14887,2026-10-30,06:35:00,11,Mercer,1102,Ewing Twsp,579,County 579 MP 0,1,1,0,0,0,2026-11-02 22:58:16
 2026,14886,2026-10-30,05:39:00,14,Morris,1429,Parsippany-Troy Hil,80,Interstate 80 MP 41.8,1,1,0,0,0,2026-10-31 19:02:45
 2026,14885,2026-10-30,01:03:00,21,Warren,2106,Frelinghuysen Twsp,80,Interstate 80,1,1,0,0,0,2026-10-30 19:49:27
+2026,14970,2026-10-29,07:49:00,18,Somerset,1810,Hillsborough Twsp,514,County 514,1,1,0,0,0,2026-12-15 11:48:00
 2026,14881,2026-10-29,06:43:00,01,Atlantic,0112,Hamilton Twsp,40,State Highway 40 MP 48.3,1,0,0,1,0,2026-10-30 19:49:27
 2026,14880,2026-10-29,05:08:00,12,Middlesex,1204,East Brunswick Twsp,18,State Highway 18,1,0,0,1,0,2026-10-30 19:49:27
 2026,14902,2026-10-28,23:39:00,06,Cumberland,0601,Bridgeton City,49,State Highway 49 MP 26.12,1,0,0,0,1,2026-11-06 20:40:32
@@ -339,7 +341,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14565,2026-05-07,21:18:00,03,Burlington,0316,Hainesport Twsp,38,State Highway 38,1,1,0,0,0,2026-05-09 15:47:43
 2026,14562,2026-05-07,08:40:00,14,Morris,1435,Rockaway Twsp,80,Interstate 80 MP 34.4,1,1,0,0,0,2026-10-22 19:01:28
 2026,14563,2026-05-05,14:11:00,02,Bergen,0219,Fort Lee Boro,29,County 29 MP 2.33,1,0,0,1,0,2026-05-08 16:11:10
-2026,14556,2026-05-04,21:26:00,14,Morris,1427,Mount Olive Twsp,206,State Highway 206 MP 92.6,1,1,0,0,0,2026-05-05 16:21:42
+2026,14556,2026-05-04,21:26:00,14,Morris,1427,Mount Olive Twsp,206,State Highway 206 MP 93.04,1,1,0,0,0,2026-12-15 11:48:00
 2026,14560,2026-05-04,15:09:00,16,Passaic,1616,Woodland Park Boro,632,County 632 MP 1.45,1,0,0,1,0,2026-11-18 22:27:18
 2026,14558,2026-05-03,20:30:00,03,Burlington,0325,Mount Laurel Twsp,607,County 607 MP 2.5,1,0,0,1,0,2026-12-02 12:49:57
 2026,14555,2026-05-02,12:57:00,16,Passaic,1607,Passaic City,611,County 611 MP 3.41,1,1,0,0,0,2026-11-11 21:42:45
