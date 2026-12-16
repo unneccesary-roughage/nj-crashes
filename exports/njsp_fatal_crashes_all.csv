@@ -1,5 +1,6 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
-2026,14971,2026-12-13,09:53:00,01,Atlantic,0105,Buena Vista Twsp,54,State Highway 54,1,1,0,0,0,2026-12-15 11:48:00
+2026,14973,2026-12-15,01:22:00,03,Burlington,0315,Florence Twsp,130,State Highway 130 MP 49.84,1,0,0,1,0,2026-12-16 07:16:11
+2026,14971,2026-12-13,09:53:00,01,Atlantic,0105,Buena Vista Twsp,54,State Highway 54 MP 7,1,1,0,0,0,2026-12-16 07:16:11
 2026,14965,2026-12-09,17:35:00,19,Sussex,1911,Hardyston Twsp,,Wits End Rd,1,0,0,1,0,2026-12-12 07:21:39
 2026,14963,2026-12-09,15:33:00,14,Morris,1429,Parsippany-Troy Hil,,2467 RT 10 East,1,1,0,0,0,2026-12-11 07:25:46
 2026,14966,2026-12-09,13:55:00,13,Monmouth,1326,Manalapan Twsp,,Briarheath Ave,1,1,0,0,0,2026-12-12 07:21:39
@@ -288,7 +289,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14627,2026-06-09,14:54:00,19,Sussex,1910,Hampton Twsp,622,County 622 MP 1.6,1,1,0,0,0,2026-10-09 19:58:32
 2026,14640,2026-06-09,01:10:00,07,Essex,0714,Newark City,603,County 603,1,0,0,1,0,2026-06-17 17:47:37
 2026,14624,2026-06-08,13:51:00,13,Monmouth,1304,Colts Neck Twsp,34,State Highway 34 MP 13,1,1,0,0,0,2026-06-09 17:22:48
-2026,14626,2026-06-07,20:22:00,16,Passaic,1608,Paterson City,,Madison Ave,1,0,0,1,0,2026-06-10 17:55:13
+2026,14626,2026-06-07,20:22:00,16,Passaic,1608,Paterson City,,Madison Ave,1,0,0,1,0,2026-12-16 07:16:11
 2026,14623,2026-06-07,19:00:00,03,Burlington,0325,Mount Laurel Twsp,295,Interstate 295 MP 36.2,1,1,0,0,0,2026-06-10 17:55:13
 2026,14638,2026-06-07,15:54:00,10,Hunterdon,1021,Raritan Twsp,523,County 523,1,0,0,1,0,2026-06-17 17:47:37
 2026,14621,2026-06-07,00:40:00,20,Union,2012,Plainfield City,,Woodland Ave,1,0,1,0,0,2026-06-08 17:49:30
@@ -438,7 +439,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14434,2026-03-01,06:25:00,12,Middlesex,1225,Woodbridge Twsp,611,County 611,1,0,0,1,0,2026-03-02 15:59:06
 2026,14442,2026-02-28,00:53:00,11,Mercer,1102,Ewing Twsp,,Wilburtha Rd,1,1,0,0,0,2026-03-06 15:58:05
 2026,14433,2026-02-28,00:47:00,01,Atlantic,0112,Hamilton Twsp,40,State Highway 40 MP 40.9,1,1,0,0,0,2026-04-10 15:49:42
-2026,14432,2026-02-25,15:26:00,15,Ocean,1518,Manchester Twsp,70,State Highway 70,1,1,0,0,0,2026-02-27 15:56:43
+2026,14432,2026-02-25,15:26:00,15,Ocean,1518,Manchester Twsp,70,State Highway 70 MP 40.19,1,1,0,0,0,2026-12-16 07:16:11
 2026,14429,2026-02-23,21:45:00,18,Somerset,1806,Bridgewater Twsp,287,Interstate 287 MP 14.4,1,0,0,1,0,2026-10-09 19:58:32
 2026,14427,2026-02-22,04:02:00,12,Middlesex,1205,Edison Twsp,95,New Jersey Turnpike,1,1,0,0,0,2026-02-23 16:36:28
 2026,14426,2026-02-21,21:09:00,20,Union,2004,Elizabeth City,95,New Jersey Turnpike MP 100.5,1,0,0,1,0,2026-07-28 16:38:05
@@ -488,7 +489,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14367,2026-01-09,20:29:00,20,Union,2019,Union Twsp,22,State Highway 22,1,0,0,1,0,2026-02-19 15:23:13
 2026,14380,2026-01-08,15:33:00,09,Hudson,0904,Harrison Town,,Woodland Drive,1,0,0,1,0,2026-06-19 17:16:07
 2026,14365,2026-01-07,21:20:00,15,Ocean,1506,Brick Twsp,66,County 66 MP .82,1,1,0,0,0,2026-02-19 15:23:13
-2026,14363,2026-01-07,09:37:00,13,Monmouth,1316,Freehold Twsp,524,County 524,1,0,1,0,0,2026-02-19 15:23:13
+2026,14363,2026-01-07,09:37:00,13,Monmouth,1316,Freehold Twsp,524,County 524 MP 20.41,1,0,1,0,0,2026-12-16 07:16:11
 2026,14389,2026-01-05,17:40:00,15,Ocean,1529,South Toms River Bo,166,State Highway 166 MP .97,1,1,0,0,0,2026-12-04 22:17:20
 2026,14360,2026-01-05,11:40:00,01,Atlantic,0112,Hamilton Twsp,40,State Highway 40 MP 48.73,1,1,0,0,0,2026-04-10 15:49:42
 2026,14359,2026-01-05,02:08:00,16,Passaic,1612,Totowa Boro,80,Interstate 80,2,1,1,0,0,2026-02-19 15:23:13
