@@ -1,13 +1,8 @@
-RUNDATE: Tue Dec 15 10:00:03 EST 2026
+RUNDATE: Wed Dec 16 12:24:42 EST 2026
 
-New crashes: 1
-Updated crashes: 4
-
-NEW:
-  - ACCID 14973 | 12/15/2026 1:22 AM | Florence Twsp, Burlington | 130 | State Highway 130 MP 49.84 | Killed: Pedestrian (1)
+New crashes: 0
+Updated crashes: 2
 
 UPDATED:
-  - ACCID 14971 | 12/13/2026 9:53 AM | Buena Vista Twsp, Atlantic | 54 | State Highway 54 MP 7 | Killed: Driver (1)
-  - ACCID 14626 | 06/07/2026 8:22 PM | Paterson City, Passaic | None | Madison Ave | Killed: Pedestrian (1)
-  - ACCID 14432 | 02/25/2026 3:26 PM | Manchester Twsp, Ocean | 70 | State Highway 70 MP 40.19 | Killed: Driver (1)
-  - ACCID 14363 | 01/07/2026 9:37 AM | Freehold Twsp, Monmouth | 524 | County 524 MP 20.41 | Killed: Passenger (1)
+  - ACCID 14607 | 06/03/2026 1:23 PM | Lumberton Twsp, Burlington | 612 | County 612 MP 8.86 | Killed: Driver (1)
+  - ACCID 14455 | 03/13/2026 5:36 AM | Manchester Twsp, Ocean | 530 | County 530 MP 22.07 | Killed: Driver (1)
