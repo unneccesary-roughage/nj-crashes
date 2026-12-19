@@ -1,13 +1,9 @@
-RUNDATE: Fri Dec 18 10:00:02 EST 2026
+RUNDATE: Sat Dec 19 10:00:02 EST 2026
 
-New crashes: 2
+New crashes: 0
 Updated crashes: 3
 
-NEW:
-  - ACCID 14975 | 12/16/2026 11:22 AM | Sayreville Boro, Middlesex | 444 | Garden State Parkway | Killed: Driver (1)
-  - ACCID 14974 | 12/16/2026 9:20 AM | Marlboro Twsp, Monmouth | 34 | State Highway 34 MP 20 | Killed: Driver (1)
-
 UPDATED:
-  - ACCID 14608 | 05/31/2026 10:59 PM | Maple Shade Twsp, Burlington | 73 | State Highway 73 MP 28.33 | Killed: Passenger (1)
-  - ACCID 14468 | 03/20/2026 4:38 AM | Evesham Twsp, Burlington | 73 | State Highway 73 MP 25.56 | Killed: Driver (1)
-  - ACCID 14384 | 01/17/2026 10:58 AM | Neptune Twsp, Monmouth | 33 | State Highway 33 MP 41.34 | Killed: Driver (1)
+  - ACCID 14703 | 07/20/2026 12:21 AM | Elk Twsp, Gloucester | 55 | State Highway 55 MP 47.2 | Killed: Driver (1)
+  - ACCID 14635 | 06/13/2026 6:02 PM | Buena Vista Twsp, Atlantic | None | Railroad Blvd | Killed: Passenger (1)
+  - ACCID 14463 | 03/18/2026 6:19 AM | Matawan Boro, Monmouth | None | Railroad Plaza | Killed: Pedestrian (1)

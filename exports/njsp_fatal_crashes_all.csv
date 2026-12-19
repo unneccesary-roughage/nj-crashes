@@ -223,7 +223,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14710,2026-07-22,20:47:00,04,Camden,0408,Camden City,543,County 543 MP .88,1,1,0,0,0,2026-11-14 19:40:14
 2026,14707,2026-07-20,19:48:00,19,Sussex,1924,Wantage Twsp,,Brink Rd,1,1,0,0,0,2026-11-11 21:42:45
 2026,14708,2026-07-20,18:26:00,12,Middlesex,1219,Sayreville Boro,,Chevalier Ave,1,1,0,0,0,2026-07-21 16:20:14
-2026,14703,2026-07-20,00:36:00,08,Gloucester,0804,Elk Twsp,55,State Highway 55,1,1,0,0,0,2026-07-21 16:20:14
+2026,14703,2026-07-20,00:21:00,08,Gloucester,0804,Elk Twsp,55,State Highway 55 MP 47.2,1,1,0,0,0,2026-12-19 18:58:57
 2026,14729,2026-07-18,17:16:00,04,Camden,0428,Pine Hill Boro,689,County 689 MP 4.58,1,1,0,0,0,2026-08-07 15:51:58
 2026,14705,2026-07-18,13:23:00,08,Gloucester,0820,West Deptford Twsp,642,County 642,1,1,0,0,0,2026-07-21 16:20:14
 2026,14702,2026-07-18,07:13:00,12,Middlesex,1225,Woodbridge Twsp,440,State Highway 440,1,1,0,0,0,2026-07-20 16:21:28
@@ -281,7 +281,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14639,2026-06-14,02:56:00,14,Morris,1414,Jefferson Twsp,15,State Highway 15,1,1,0,0,0,2026-06-17 17:47:37
 2026,14642,2026-06-14,01:01:00,12,Middlesex,1222,South Plainfield Bo,529,County 529 MP 5.88,1,1,0,0,0,2026-06-19 17:16:07
 2026,14632,2026-06-13,21:41:00,18,Somerset,1806,Bridgewater Twsp,533,County 533 MP 29.45,1,1,0,0,0,2026-06-14 16:19:00
-2026,14635,2026-06-13,18:02:00,01,Atlantic,0105,Buena Vista Twsp,,Railroad Blvd,1,0,1,0,0,2026-06-15 19:01:38
+2026,14635,2026-06-13,18:02:00,01,Atlantic,0105,Buena Vista Twsp,,Railroad Blvd,1,0,1,0,0,2026-12-19 18:58:57
 2026,14634,2026-06-13,00:28:00,06,Cumberland,0605,Fairfield Twsp,49,State Highway 49,1,0,0,1,0,2026-06-15 19:01:38
 2026,14636,2026-06-13,00:06:00,09,Hudson,0907,Kearny Town,699,County 699 MP 1.51,1,1,0,0,0,2026-10-24 17:47:16
 2026,14630,2026-06-11,10:18:00,12,Middlesex,1214,New Brunswick City,693,County 693,1,0,0,0,1,2026-06-12 17:35:32
@@ -411,7 +411,7 @@ statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,f
 2026,14467,2026-03-20,03:15:00,12,Middlesex,1219,Sayreville Boro,615,County 615,1,1,0,0,0,2026-03-22 01:37:08
 2026,14464,2026-03-20,02:20:00,08,Gloucester,0802,Deptford Twsp,55,State Highway 55 MP 56.2,1,1,0,0,0,2026-11-24 01:58:43
 2026,14477,2026-03-19,08:05:00,07,Essex,0714,Newark City,,Elizabeth Ave,1,0,0,1,0,2026-03-27 15:50:09
-2026,14463,2026-03-18,06:19:00,13,Monmouth,1329,Matawan Boro,,Harrel St,1,0,0,1,0,2026-03-20 18:34:30
+2026,14463,2026-03-18,06:19:00,13,Monmouth,1329,Matawan Boro,,Railroad Plaza,1,0,0,1,0,2026-12-19 18:58:57
 2026,14461,2026-03-17,22:40:00,11,Mercer,1103,Hamilton Twsp,29,State Highway 29 MP .8,1,0,0,1,0,2026-03-20 18:34:30
 2026,14506,2026-03-17,15:29:00,02,Bergen,0221,Garfield City,,Jewell St,1,0,0,1,0,2026-04-07 16:08:00
 2026,14478,2026-03-16,13:03:00,09,Hudson,0910,Union City,,34th St,1,0,0,1,0,2026-07-16 16:14:30
