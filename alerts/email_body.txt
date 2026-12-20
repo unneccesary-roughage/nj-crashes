@@ -1,9 +1,7 @@
-RUNDATE: Sat Dec 19 10:00:02 EST 2026
+RUNDATE: Sun Dec 20 10:00:02 EST 2026
 
-New crashes: 0
-Updated crashes: 3
+New crashes: 1
+Updated crashes: 0
 
-UPDATED:
-  - ACCID 14703 | 07/20/2026 12:21 AM | Elk Twsp, Gloucester | 55 | State Highway 55 MP 47.2 | Killed: Driver (1)
-  - ACCID 14635 | 06/13/2026 6:02 PM | Buena Vista Twsp, Atlantic | None | Railroad Blvd | Killed: Passenger (1)
-  - ACCID 14463 | 03/18/2026 6:19 AM | Matawan Boro, Monmouth | None | Railroad Plaza | Killed: Pedestrian (1)
+NEW:
+  - ACCID 14976 | 12/19/2026 6:29 PM | Franklin Twsp, Somerset | 27 | State Highway 27 MP 4.98 | Killed: Driver (1)
