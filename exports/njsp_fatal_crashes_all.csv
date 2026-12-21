@@ -1,4 +1,7 @@
 statsyear,accid,crash_date,crash_time,ccode,cname,mcode,mname,highway,location,fatalities,fatal_d,fatal_p,fatal_t,fatal_b,fetched_at
+2026,14979,2026-12-21,03:02:00,04,Camden,0427,Pennsauken Twsp,130,State Highway 130,1,0,0,1,0,2026-12-21 22:20:49
+2026,14977,2026-12-20,06:36:00,12,Middlesex,1221,South Brunswick Tws,1,State Highway 1 MP 15.75,2,0,0,2,0,2026-12-21 22:20:49
+2026,14978,2026-12-20,03:49:00,20,Union,2004,Elizabeth City,,Elizabeth Ave,1,1,0,0,0,2026-12-21 22:20:49
 2026,14976,2026-12-19,18:29:00,18,Somerset,1808,Franklin Twsp,27,State Highway 27 MP 4.98,1,1,0,0,0,2026-12-20 19:00:08
 2026,14975,2026-12-16,11:22:00,12,Middlesex,1219,Sayreville Boro,444,Garden State Parkway,1,1,0,0,0,2026-12-18 19:27:33
 2026,14974,2026-12-16,09:20:00,13,Monmouth,1328,Marlboro Twsp,34,State Highway 34 MP 20,1,1,0,0,0,2026-12-18 19:27:33
