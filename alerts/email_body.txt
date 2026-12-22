@@ -1,9 +1,10 @@
-RUNDATE: Mon Dec 21 10:00:01 EST 2026
+RUNDATE: Tue Dec 22 10:00:01 EST 2026
 
-New crashes: 3
-Updated crashes: 0
+New crashes: 1
+Updated crashes: 1
 
 NEW:
-  - ACCID 14979 | 12/21/2026 3:02 AM | Pennsauken Twsp, Camden | 130 | State Highway 130 | Killed: Pedestrian (1)
-  - ACCID 14977 | 12/20/2026 6:36 AM | South Brunswick Tws, Middlesex | 1 | State Highway 1 MP 15.75 | Killed: Pedestrian (2)
-  - ACCID 14978 | 12/20/2026 3:49 AM | Elizabeth City, Union | None | Elizabeth Ave | Killed: Driver (1)
+  - ACCID 14818 | 08/29/2026 9:39 AM | Pemberton Twsp, Burlington | None | Springfield Rd | Killed: Driver (1)
+
+UPDATED:
+  - ACCID 14425 | 02/21/2026 2:17 AM | Westampton Twsp, Burlington | 95 | New Jersey Turnpike MP 43.1 | Killed: Driver (1), Passenger (2)
